@@ -55,4 +55,4 @@ jobs:
         run: |
           token="$(curl -fsS --max-time 20 -H "Authorization: bearer $ACTIONS_ID_TOKEN_REQUEST_TOKEN" "${ACTIONS_ID_TOKEN_REQUEST_URL}&audience=${LAUNCHS_URL}" | jq -r .value)"
           curl -fsS --max-time 20 -X POST -H "Authorization: Bearer ${token}" "${LAUNCHS_URL}/api/v1/github/hooks/build"
-# launchs-request: 13fb97fa-f57d-47e3-86e8-6e75cff28ab2
+# launchs-request: 37f21242-c194-4fc0-a871-6c24efc04e1c
